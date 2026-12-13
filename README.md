@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Независимый сервис передачи медиапотоков Filmotiv на Node.js. Не объединён с Genopoisk Media, поскольку обслуживает отдельное приложение.
+
+**EN.** Independent Node.js media streaming service for Filmotiv. Kept separate from Genopoisk Media because it serves a distinct application.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/filmotiv-media)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # filmotiv-media — независимый видео-прокси Filmotiv для Render
 
 Выносит стриминговый прокси `/api/media` с Vercel (лимит Fast Origin Transfer
