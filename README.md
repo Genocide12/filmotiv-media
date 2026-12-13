@@ -1,3 +1,28 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="Filmotiv Media — project cover" width="100%"></p>
+
+# Filmotiv Media
+
+[Русский](#русский) · [English](#english) · [Releases](https://github.com/Genocide12/filmotiv-media/releases) · [Issues](https://github.com/Genocide12/filmotiv-media/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Независимый сервис передачи медиапотоков Filmotiv на Node.js. Не объединён с Genopoisk Media, поскольку обслуживает отдельное приложение.
+
+> Исторический репозиторий семейства: [Filmotiv](https://github.com/Genocide12/Filmotiv). Для новых изменений используйте основной проект. Существующее развёртывание сохранено до проверки миграции.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Independent Node.js media streaming service for Filmotiv. Kept separate from Genopoisk Media because it serves a distinct application.
+
+> Historical family repository: [Filmotiv](https://github.com/Genocide12/Filmotiv). Use the canonical project for new work. Existing deployment is retained pending migration checks.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
